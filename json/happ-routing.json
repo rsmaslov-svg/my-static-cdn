@@ -51,7 +51,9 @@
     "255.255.255.255",
     "geoip:ru"
   ],
-  "ProxySites": [],
+  "ProxySites": [
+    "joyreactor.cc"
+  ],
   "ProxyIp": [],
   "BlockSites": [
     "geosite:category-ads-all"
